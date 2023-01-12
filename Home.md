@@ -4,4 +4,4 @@ Welcome to the FaultVault Wiki! FaultVault is a bug-tracking software developed 
 
 ## Directory
 
-[Getting Started](#)
+* [Getting Started](https://github.com/bayl0n/faultvault/wiki/Getting-Started)
