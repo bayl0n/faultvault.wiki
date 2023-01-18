@@ -1,3 +1,3 @@
 # Installation
 
-FaultVault uses Flask for its backend at the moment
+FaultVault uses Laravel for its backend.
