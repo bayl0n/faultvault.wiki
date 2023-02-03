@@ -2,7 +2,7 @@
 
 ### Faults
 
-| name | column type |
+| column | type |
 |---|---|
 | id | primary key |
 | user_id | foreign key|
@@ -14,7 +14,7 @@
 
 ### Projects
 
-| name | column type |
+| column | type |
 |---|---|
 | id | primary key |
 | user_id | foreign key |
