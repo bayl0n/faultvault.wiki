@@ -8,7 +8,7 @@
 | user_id | foreign key|
 | title | varchar(70) |
 | description | longText |
-| status | enum `open`, `in_progress`, `todo`, `closed`, `resolved` `abandoned`, `backlog` |
+| status | enum `open`, `in_progress`, `todo`, `closed`, `resolved`, `abandoned`, `backlog` |
 | priority | enum `lowest`, `low`, `medium`, `high`, `highest` |
 | timestamps | timestamp |
 
